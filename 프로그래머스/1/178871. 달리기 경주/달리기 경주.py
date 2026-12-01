@@ -1,5 +1,5 @@
 def solution(players, callings):
-    rank = {name:idx for idx,name in enumerate(players)}
+    rank={name:idx for idx, name in enumerate(players)}
     
     for name in callings:
         currentidx=rank[name]
@@ -10,5 +10,4 @@ def solution(players, callings):
         
         players[currentidx-1]=name
         players[currentidx]=front
-
     return players
