@@ -1,10 +1,7 @@
 def solution(name, yearning, photo):
     answer = []
-    scores={name:score for name, score in zip(name,yearning)}
+    scores= dict(zip(name,yearning))
     
     for i in photo:
-        result=0
-        for j in i:
-            result+=scores.get(j,0)
-        answer.append(result)
+        answer.append(sum(scores.get(j,0) for j in i))
     return answer
