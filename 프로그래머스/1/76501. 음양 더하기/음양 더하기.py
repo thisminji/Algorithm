@@ -4,5 +4,5 @@ def solution(absolutes, signs):
         if sign==True:
             answer+=num
         else :
-            answer+=num*-1
+            answer-=num
     return answer
