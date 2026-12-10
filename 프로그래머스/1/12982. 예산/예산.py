@@ -1,9 +1,9 @@
 def solution(d, budget):
     answer = 0
-    cnt=0
     d.sort()
     for i in d:
-        if answer+i<=budget:
-            answer+=i
-            cnt+=1
-    return cnt
+        if i>budget:
+            break
+        budget-=i
+        answer+=1
+    return answer
