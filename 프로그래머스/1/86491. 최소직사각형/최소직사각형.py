@@ -1,9 +1,8 @@
 def solution(sizes):
-    max_list=[]
-    min_list=[]
-    
+    answer = 0
+    big=[]
+    small=[]
     for i in sizes:
-        max_list.append(max(i))
-        min_list.append(min(i))
-
-    return max(max_list)*max(min_list)
+        big.append(max(i[0],i[1]))
+        small.append(min(i[0],i[1]))
+    return max(big)*max(small)
