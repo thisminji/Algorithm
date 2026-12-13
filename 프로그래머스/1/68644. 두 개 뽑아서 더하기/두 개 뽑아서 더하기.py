@@ -1,8 +1,7 @@
 from itertools import combinations
 def solution(numbers):
-    answer = []
+    answer = set()
     for i in combinations(numbers,2):
-        if sum(i) not in answer:
-            answer.append(sum(i))
-    answer.sort()
+        answer.add(sum(i))
+    answer=sorted(answer)
     return answer
