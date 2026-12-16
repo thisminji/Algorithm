@@ -1,5 +1,5 @@
 def solution(number, limit, power):
-    answer = []
+    answer = 0
     num=[]
     
     for i in range(1,number+1):
@@ -10,12 +10,9 @@ def solution(number, limit, power):
                     cnt+=1
                 else:
                     cnt+=2
-        num.append(cnt)
-        
-    for i in num:
-        if i <= limit:
-            answer.append(i)
+                    
+        if cnt<=limit:
+            answer+=cnt
         else:
-            answer.append(power)
-                
-    return sum(answer)
+            answer+=power
+    return answer
