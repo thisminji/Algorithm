@@ -1,15 +1,14 @@
 def solution(board, h, w):
-
     n=len(board)
-    count=0
     dh=[0, 1, -1, 0]
     dw=[1, 0, 0, -1]
+    cnt=0
     
     for i in range(4):
-        xh=h+dh[i]
         xw=w+dw[i]
+        xh=h+dh[i]
         
-        if 0<=xh<n and 0<=xw<n:
+        if 0<=xw<n and 0<=xh<n:
             if board[h][w]==board[xh][xw]:
-                count+=1     
-    return count
+                cnt+=1
+    return cnt
