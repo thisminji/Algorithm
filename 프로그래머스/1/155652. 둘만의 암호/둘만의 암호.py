@@ -1,6 +1,6 @@
 def solution(s, skip, index):
     answer = ''
-    
+
     for i in s:
         cnt=0
         while cnt<index:
