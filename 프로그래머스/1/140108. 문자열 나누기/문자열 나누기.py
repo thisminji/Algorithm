@@ -3,10 +3,10 @@ def solution(s):
     first=0
     left=0
     
-    for i in range(len(s)):
+    for i in s:
         if first==0 and left==0:
-            stand=s[i]
-        if stand==s[i]:
+            stand=i
+        if stand==i:
             first+=1
         else:
             left+=1
@@ -14,7 +14,6 @@ def solution(s):
             answer+=1
             first=0
             left=0
-            
     if first!=left:
-        answer+=1
+        answer+=1        
     return answer
