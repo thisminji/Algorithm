@@ -6,5 +6,5 @@ def solution(lottos, win_nums):
     for i in lottos:
         if i in win_nums:
             cnt+=1
-
+    
     return [rank[cnt+zero],rank[cnt]]
