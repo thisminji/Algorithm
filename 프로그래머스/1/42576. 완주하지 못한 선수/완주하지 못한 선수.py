@@ -1,10 +1,10 @@
 def solution(participant, completion):
-    count={}
-    
+    cnt={}
     for i in participant:
-        count[i]=count.get(i,0)+1
+        cnt[i]=cnt.get(i,0)+1
     for i in completion:
-        count[i]=count.get(i,0)-1
-    for i in count:
-        if count[i]==1:
-            return i
+        cnt[i]-=1
+
+    for key,value in cnt.items():
+        if value==1:
+            return key
