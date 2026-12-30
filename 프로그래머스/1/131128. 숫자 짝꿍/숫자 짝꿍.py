@@ -5,8 +5,8 @@ def solution(X, Y):
         x_cnt=X.count(str(i))
         y_cnt=Y.count(str(i))
         answer+=str(i)*min(x_cnt,y_cnt)
-    if answer=='':
-        return '-1'
-    elif answer[0]=='0':
-        return '0'      
+    if not answer:
+        return "-1"
+    elif  answer[0]=='0':
+        return "0"
     return answer
